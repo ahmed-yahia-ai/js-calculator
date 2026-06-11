@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.calculator {
+  background: #1e1e2e;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  width: 320px;
+}
+
+.display {
+  background: #13131f;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.expression {
+  color: #666;
+  font-size: 16px;
+  min-height: 24px;
+  word-break: break-all;
+}
+
+.result {
+  color: #ffffff;
+  font-size: 42px;
+  font-weight: 300;
+  word-break: break-all;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background: #2a2a3e;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 18px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-weight: 400;
+}
+
+.btn:hover {
+  background: #3a3a5e;
+  transform: scale(1.05);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn.operator {
+  background: #2d4a7a;
+  color: #5b9bd5;
+  font-weight: 600;
+}
+
+.btn.operator:hover {
+  background: #3a5f9a;
+}
+
+.btn.equals {
+  background: linear-gradient(135deg, #1a56a0, #2563eb);
+  color: white;
+  font-weight: 600;
+}
+
+.btn.equals:hover {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+}
+
+.btn.span2 {
+  grid-column: span 2;
+  background: #3a2a2a;
+  color: #e05555;
+}
+
+.btn.span2:hover {
+  background: #4a3a3a;
+}
